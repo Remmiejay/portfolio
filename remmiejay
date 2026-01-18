@@ -1,0 +1,104 @@
+# Hi, I’m remmie jay👋
+
+> Building things that solve problems — with clean code, thoughtful design, and a dash of curiosity.
+
+[![Website](https://img.shields.io/badge/website-portfolio-blue)](https://github.com/Remmiejay/portfolio)
+[![Email](https://img.shields.io/badge/olaleyerhamon@gmail.com-green)](mailto:olaleyerhamon@gmail.com)
+[![Twitter](https://img.shields.io/badge/twitter-@yourhandle-1DA1F2)](https://twitter.com/yourhandle)
+[![LinkedIn](https://img.shields.io/badge/linkedin-YourName-0A66C2)](https://linkedin.com/in/yourhandle)
+
+---
+
+## About me
+I'm a pragmatic developer who cares about clean architecture, meaningful user experiences, and shipping reliable software. I love turning ideas into production-ready projects and learning new tools that make building faster and more robust.
+
+- 🔭 Currently working on: a modern portfolio and a couple of open-source tools to automate developer workflows.
+- 🌱 I’m learning: advanced TypeScript patterns and backend scalability.
+- 👯 I’m looking to collaborate on: developer tools, web apps, and anything with real user impact.
+- 💬 Ask me about: system design, testing strategies, deployment pipelines.
+- 📫 How to reach me: see the Contact section below.
+
+---
+
+## Core strengths
+- Languages: JavaScript, TypeScript, Python
+- Frameworks & Tools: React, Next.js, Node.js, Express, Docker, GitHub Actions
+- Topics: API design, testing (unit/integration), CI/CD, performance optimization
+- Soft skills: technical communication, code reviews, mentoring, product-focused thinking
+
+---
+
+## Featured projects
+> Links are placeholders — replace with your repos and one-line descriptions.
+
+### Project One — Awesome Project
+- Repository: `Remmiejay/awesome-project`
+- What it is: A short description (1–2 lines) that explains the problem it solves and the technologies used.
+- Why it matters: Explain the impact or a key achievement (performance gain, adoption, learning).
+
+### Project Two — Developer Tool
+- Repository: `Remmiejay/dev-tool`
+- What it is: A CLI / library / service that automates or simplifies a workflow.
+- Highlights: showcase tests, CI integration, or a notable implementation detail.
+
+### Project Three — Experimental Demo
+- Repository: `Remmiejay/demo`
+- What it is: A creative exploration (e.g., visualization, POC, or learning project).
+- Learning: mention what you learned and what you would do next.
+
+---
+
+## Quick install / demo
+```bash
+# Clone and run a featured project (example)
+git clone https://github.com/Remmiejay/awesome-project.git
+cd awesome-project
+npm install
+npm run dev
+```
+
+---
+
+## How I work
+- I prefer small, iterative experiments and frequent feedback.
+- I value automated tests and reproducible deployments.
+- Clear diffs, descriptive commit messages, and inclusive code reviews are how I like to collaborate.
+
+---
+
+## How you can collaborate
+- Open an issue or submit a PR if you found a bug or have an improvement.
+- Propose an idea via a discussion or an issue — I’m happy to pair on design and implementation.
+- Sponsor or star projects you find helpful :)
+
+---
+
+## Tech stack (high level)
+- Frontend: React, Next.js, Tailwind CSS
+- Backend: Node.js, Express, PostgreSQL
+- DevOps: Docker, GitHub Actions, Vercel
+- Testing: Jest, React Testing Library, Playwright
+
+---
+
+## Contact
+- Email: you@example.com
+- Twitter: [@yourhandle](https://twitter.com/yourhandle)
+- LinkedIn: [Your Name](https://linkedin.com/in/yourhandle)
+- Portfolio: https://your-portfolio.example
+
+---
+
+## Fun facts
+- I enjoy keyboard-driven workflows, coffee, and building tiny productivity tools.
+- Hobbies: photography, hiking, and tinkering with mechanical keyboards.
+
+---
+
+If you'd like, I can:
+- personalize the copy to match your voice (professional, casual, playful),
+- add real project descriptions and repo links,
+- generate badges and GitHub-stat widgets,
+- create a short "pinned projects" table for the repo list.
+
+_Last updated: 2026-01-18_
